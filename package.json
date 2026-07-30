@@ -1,0 +1,30 @@
+{
+  "name": "github_capstone_sdlc",
+  "version": "1.0.0",
+  "description": "GitHub Copilot capstone for automated documentation sync",
+  "main": "src/index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+     "start": "node src/index.js",
+     "test": "node --test"
+   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sravani1233456/GitHub_Capstone_SDLC.git"
+  },
+  "keywords": [
+     "copilot",
+     "capstone",
+     "documentation",
+     "sync"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Sravani1233456/GitHub_Capstone_SDLC/issues"
+  },
+  "homepage": "https://github.com/Sravani1233456/GitHub_Capstone_SDLC#readme"
+}
